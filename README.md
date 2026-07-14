@@ -1,2 +1,15 @@
 # OpenVideoEditor
 Open Source Video Editor
+
+## License
+
+Copyright (C) 2026 Gaegeumchi.
+
+This project is licensed under the GNU Affero General Public License v3.0 - see the [LICENSE](LICENSE) file for details.
+
+---
+
+### Permissions & Conditions
+- **Personal and Commercial Use:** You are free to use, modify, and run this project (even for commercial services).
+- **Network Service / SaaS:** If you modify this code and run it as a network service (SaaS), you **MUST** make the entire source code of your service available to the public under the same AGPL-3.0 license.
+- **No Warranty:** This software is provided "as is", without warranty of any kind.
