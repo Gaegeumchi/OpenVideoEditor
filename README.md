@@ -1,6 +1,12 @@
 # OpenVideoEditor
 Open Source Video Editor
 
+
+## TODO List
+- [x] Video multi-audio track
+- [ ] Auto video object tracking
+- [ ] Auto transcription with STT
+
 ## License
 
 Copyright (C) 2026 Gaegeumchi.
