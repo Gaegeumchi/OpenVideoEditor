@@ -1,6 +1,6 @@
 # OpenVideoEditor
-Open Source Video Editor
-
+Open-source, web-based video editor
+The ultimate goal is to use WebGPU to support hardware acceleration on the web and ensure that it performs just as well as Premiere Pro even for intermediate tasks
 
 ## TODO List
 - [x] Video multi-audio track
